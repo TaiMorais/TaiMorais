@@ -1,6 +1,5 @@
 # Oii! Eu sou a Tainara (Lalinha), seja bem-vindo ao meu GitHub! 👋
 
-- 🎓 Cursando **Sistemas de Informação** no último período na **Universidade Federal de Ouro Preto (UFOP)**.
 - 🛠️ Técnica em **Desenvolvimento de Sistemas** pelo **COLTEC-UFMG**.
 - 📊 Apaixonada por **dados** e tudo relacionado a **ETL**, **Power BI**, **integração de dados**, e **ERP** e **Bancos**.
 - 🤖 Atualmente estudando **IA Generativa**, com foco em **Transformers com Mecanismo de Curiosidade para o Problema de Visual Q/A em IA Generativa**.
